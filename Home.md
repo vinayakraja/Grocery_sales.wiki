@@ -14,17 +14,4 @@ All of these services share common features: they send you every single ingredie
 •	 It provides great opportunity for Delivery Kit to focus on this category and tap on them without much effort. 
 •	 Family driven decision making turned out to be biggest factor in deciding to take risk and experiment. Household for which family is focal point stuck to traditional way of shopping and cooking at home. 
 
-Mosaic Variable	Model contribution	Willingness to experiment	Maximize $ Value	Decision Making Driven by Family
-A03 Kids and Cabernet	Negative	Yes	Yes	No
-B10 Cosmopolitan Achievers	Negative	Yes	Yes	No
-F22 Fast Track Couples	Negative	Yes	Yes	No
-G25 Urban Edge	Negative	Yes	Yes	No
-O51 Digital Dependents	Negative	Yes	Yes	No
-O53 Colleges and Cafes Going	Negative	Yes	Yes	No
-O54 Striving Single Scene	Negative	Yes	Yes	No
-A04 Picture Perfect Families	Positive	No	No	Yes
-B07 Generational Soup  	Positive	No	Yes	Yes
-F23 Families Matter Most	Positive	No	Yes	Yes
-G24 Status Seeking Singles	Positive	No	No	Yes
-K37 Wired for Success 	Positive	Yes	Yes	No
 
